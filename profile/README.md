@@ -11,29 +11,11 @@ We develop computational tools, spectral resources, and reproducible workflows f
 <table align="center">
   <tr>
     <td align="center" width="160">
-      <a href="https://github.com/zamboni-lab/mzforge-dist">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="./assets/mzforge-dark.png">
-          <source media="(prefers-color-scheme: light)" srcset="./assets/mzforge-light.png">
-          <img src="./assets/mzforge-light.png" alt="mzforge logo" width="84">
-        </picture>
-      </a><br>
-      <a href="https://github.com/zamboni-lab/mzforge-dist"><strong>mzforge</strong></a><br>
-      <sub>Raw MS conversion &amp; features</sub>
-    </td>
-    <td align="center" width="160">
       <a href="https://github.com/zamboni-lab/masster-dist">
         <img src="./assets/masster.jpg" alt="MASSter logo" width="84">
       </a><br>
       <a href="https://github.com/zamboni-lab/masster-dist"><strong>MASSter</strong></a><br>
       <sub>Untargeted LC-MS/MS engine</sub>
-    </td>
-    <td align="center" width="160">
-      <a href="https://github.com/zamboni-lab/quack-dist">
-        <img src="./assets/quack.png" alt="QUACK logo" width="84">
-      </a><br>
-      <a href="https://github.com/zamboni-lab/quack-dist"><strong>QUACK</strong></a><br>
-      <sub>Quantum-chemical MS/MS, CCS &amp; RT</sub>
     </td>
     <td align="center" width="160">
       <a href="https://github.com/zamboni-lab/lipidoracle">
@@ -49,6 +31,24 @@ We develop computational tools, spectral resources, and reproducible workflows f
       <a href="https://github.com/zamboni-lab/fluxxy-dist"><strong>FLUXXY</strong></a><br>
       <sub><sup>13</sup>C-MFA &amp; INST-MFA engine</sub>
     </td>
+    <td align="center" width="160">
+      <a href="https://github.com/zamboni-lab/mzforge-dist">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/mzforge-dark.png">
+          <source media="(prefers-color-scheme: light)" srcset="./assets/mzforge-light.png">
+          <img src="./assets/mzforge-light.png" alt="mzforge logo" width="84">
+        </picture>
+      </a><br>
+      <a href="https://github.com/zamboni-lab/mzforge-dist"><strong>mzforge</strong></a><br>
+      <sub>Raw MS conversion &amp; features</sub>
+    </td>
+    <td align="center" width="160">
+      <a href="https://github.com/zamboni-lab/quack-dist">
+        <img src="./assets/quack.png" alt="QUACK logo" width="84">
+      </a><br>
+      <a href="https://github.com/zamboni-lab/quack-dist"><strong>QUACK</strong></a><br>
+      <sub>Quantum-chemical MS/MS, CCS &amp; RT</sub>
+    </td>
   </tr>
 </table>
 
@@ -57,6 +57,18 @@ We develop computational tools, spectral resources, and reproducible workflows f
 ## Raw Data Conversion &amp; LC-MS/MS Processing
 
 <table>
+  <tr>
+    <td align="center" width="96">
+      <a href="https://github.com/zamboni-lab/masster-dist">
+        <img src="./assets/masster.jpg" alt="MASSter logo" width="76">
+      </a>
+    </td>
+    <td>
+      <a href="https://github.com/zamboni-lab/masster-dist"><strong>masster-dist</strong></a> · <code>Python</code><br>
+      Python engine for large-scale untargeted LC-MS/MS metabolomics and lipidomics (DDA, DIA/SWATH, ZTScan), from raw vendor files to quantified consensus features with an interactive browser dashboard.<br>
+      <a href="https://metabolomics.blog/2026/03/how-we-analyze-untargeted-metabolomics-data/">Blog</a> · <a href="https://github.com/zamboni-lab/masster-dist/wiki">Wiki</a>
+    </td>
+  </tr>
   <tr>
     <td align="center" width="96">
       <a href="https://github.com/zamboni-lab/mzforge-dist">
@@ -73,39 +85,19 @@ We develop computational tools, spectral resources, and reproducible workflows f
     </td>
   </tr>
   <tr>
-    <td align="center" width="96">
-      <a href="https://github.com/zamboni-lab/masster-dist">
-        <img src="./assets/masster.jpg" alt="MASSter logo" width="76">
-      </a>
-    </td>
+    <td align="center" width="96"></td>
     <td>
-      <a href="https://github.com/zamboni-lab/masster-dist"><strong>masster-dist</strong></a> · <code>Python</code><br>
-      Python engine for large-scale untargeted LC-MS/MS metabolomics and lipidomics (DDA, DIA/SWATH, ZTScan), from raw vendor files to quantified consensus features with an interactive browser dashboard.<br>
-      <a href="https://metabolomics.blog/2026/03/how-we-analyze-untargeted-metabolomics-data/">Blog</a> · <a href="https://github.com/zamboni-lab/masster-dist/wiki">Wiki</a>
+      <a href="https://github.com/zamboni-lab/SLAW"><strong>SLAW</strong></a> · <code>R</code> <code>Docker</code><br>
+      Scalable, self-optimizing containerized processing workflow for untargeted DDA LC-MS data (predecessor to MASSter; <a href="https://doi.org/10.1021/acs.analchem.1c02687">Anal. Chem. 2021</a>).
     </td>
   </tr>
 </table>
 
-| Repository | Stack | Description |
-| :--- | :--- | :--- |
-| **[SLAW](https://github.com/zamboni-lab/SLAW)** | R / Docker | Scalable, self-optimizing containerized processing workflow for untargeted DDA LC-MS data (predecessor to MASSter; [Anal. Chem. 2021](https://doi.org/10.1021/acs.analchem.1c02687)). |
-
 ---
 
-## MS/MS Prediction, Annotation &amp; Lipidomics
+## Lipidomics, Annotation &amp; MS/MS Prediction
 
 <table>
-  <tr>
-    <td align="center" width="96">
-      <a href="https://github.com/zamboni-lab/quack-dist">
-        <img src="./assets/quack.png" alt="QUACK logo" width="76">
-      </a>
-    </td>
-    <td>
-      <a href="https://github.com/zamboni-lab/quack-dist"><strong>quack-dist</strong></a> · <code>Rust</code> <code>CLI</code><br>
-      Standalone quantum-chemistry inspired MS engine predicting MS/MS spectra (<code>CID</code>, <code>HCD</code>, <code>EAD</code>/<code>EXD</code>/<code>EID</code>, <code>EI</code>, <code>ECD</code>, <code>UVPD</code>, <code>MSn</code>), ion mobility <code>CCS</code>, LC retention time (<code>RT</code>), ionization efficiency (<code>IE</code>), zero-ML <code>GS-FingerID</code>, and fragmentation mechanism visualizations.
-    </td>
-  </tr>
   <tr>
     <td align="center" width="96">
       <a href="https://github.com/zamboni-lab/lipidoracle">
@@ -118,13 +110,39 @@ We develop computational tools, spectral resources, and reproducible workflows f
       <a href="https://zamboni-lab.github.io/lipidoracle/">Docs</a> · <a href="https://chemrxiv.org/doi/full/10.26434/chemrxiv.15009711/v1">Preprint</a>
     </td>
   </tr>
+  <tr>
+    <td align="center" width="96">
+      <a href="https://github.com/zamboni-lab/quack-dist">
+        <img src="./assets/quack.png" alt="QUACK logo" width="76">
+      </a>
+    </td>
+    <td>
+      <a href="https://github.com/zamboni-lab/quack-dist"><strong>quack-dist</strong></a> · <code>Rust</code> <code>CLI</code><br>
+      Standalone quantum-chemistry inspired MS engine predicting MS/MS spectra (<code>CID</code>, <code>HCD</code>, <code>EAD</code>/<code>EXD</code>/<code>EID</code>, <code>EI</code>, <code>ECD</code>, <code>UVPD</code>, <code>MSn</code>), ion mobility <code>CCS</code>, LC retention time (<code>RT</code>), ionization efficiency (<code>IE</code>), zero-ML <code>GS-FingerID</code>, and fragmentation mechanism visualizations.
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="96"></td>
+    <td>
+      <a href="https://github.com/zamboni-lab/lipidoracle-smiles"><strong>lipidoracle-smiles</strong></a> · <code>Rust</code><br>
+      <code>lipid_notation</code> library converting Shorthand2020 lipid shorthand names to/from extended CXSMILES while preserving structural uncertainty (<a href="https://metabolomics.blog/2026/08/fair-lipid-representation-v2/">Blog</a>).
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="96"></td>
+    <td>
+      <a href="https://github.com/zamboni-lab/MultiMS2"><strong>MultiMS2</strong></a> · <code>Spectral Library</code><br>
+      Curated multi-modal (<code>CID</code> &amp; <code>EAD</code>), multi-energy, dual-polarity MS/MS spectral library for metabolite annotation and ML model development (<a href="https://doi.org/10.5281/zenodo.17417088">Zenodo</a>).
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="96"></td>
+    <td>
+      <a href="https://github.com/zamboni-lab/smartclass"><strong>smartclass</strong></a> · <code>Python</code><br>
+      Toolkit and Wikidata-linked resource for classifying chemical structures and chemical class hierarchies with SMARTS patterns (<a href="https://zamboni-lab.github.io/smartclass/">Docs</a>).
+    </td>
+  </tr>
 </table>
-
-| Repository | Stack | Description |
-| :--- | :--- | :--- |
-| **[lipidoracle-smiles](https://github.com/zamboni-lab/lipidoracle-smiles)** | Rust | `lipid_notation` library converting Shorthand2020 lipid shorthand names to/from extended CXSMILES while preserving structural uncertainty ([Blog](https://metabolomics.blog/2026/08/fair-lipid-representation-v2/)). |
-| **[MultiMS2](https://github.com/zamboni-lab/MultiMS2)** | Spectral Library | Curated multi-modal (`CID` &amp; `EAD`), multi-energy, dual-polarity MS/MS spectral library for metabolite annotation and ML model development ([Zenodo](https://doi.org/10.5281/zenodo.17417088)). |
-| **[smartclass](https://github.com/zamboni-lab/smartclass)** | Python | Toolkit and Wikidata-linked resource for classifying chemical structures and chemical class hierarchies with SMARTS patterns ([Docs](https://zamboni-lab.github.io/smartclass/)). |
 
 ---
 
@@ -142,12 +160,21 @@ We develop computational tools, spectral resources, and reproducible workflows f
       Pure-Rust engine for steady-state and isotopically non-stationary <sup>13</sup>C-Metabolic Flux Analysis (<code>INST-MFA</code>) and GPU-accelerated Simulation-Based Inference (<code>SBI</code>), shipped as a standalone CLI and Python wheel.
     </td>
   </tr>
+  <tr>
+    <td align="center" width="96"></td>
+    <td>
+      <a href="https://github.com/zamboni-lab/sumoflux"><strong>sumoflux</strong></a> · <code>MATLAB</code><br>
+      Toolbox for targeted <sup>13</sup>C metabolic flux ratio analysis using surrogate modeling and machine learning (<a href="https://doi.org/10.1371/journal.pcbi.1005109">PLoS Comput Biol 2016</a>).
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="96"></td>
+    <td>
+      <a href="https://github.com/zamboni-lab/MNS"><strong>MNS</strong></a> · <code>MATLAB</code> <code>C++</code><br>
+      Metabolic Network Segmentation toolbox using Markov random fields to identify sites and sequential order of metabolic regulation from metabolomics and multi-omics data (<a href="https://doi.org/10.1371/journal.pcbi.1005577">PLoS Comput Biol 2017</a>).
+    </td>
+  </tr>
 </table>
-
-| Repository | Stack | Description |
-| :--- | :--- | :--- |
-| **[sumoflux](https://github.com/zamboni-lab/sumoflux)** | MATLAB | Toolbox for targeted <sup>13</sup>C metabolic flux ratio analysis using surrogate modeling and machine learning ([PLoS Comput Biol 2016](https://doi.org/10.1371/journal.pcbi.1005109)). |
-| **[MNS](https://github.com/zamboni-lab/MNS)** | MATLAB / C++ | Metabolic Network Segmentation toolbox using Markov random fields to identify sites and sequential order of metabolic regulation from metabolomics and multi-omics data ([PLoS Comput Biol 2017](https://doi.org/10.1371/journal.pcbi.1005577)). |
 
 ---
 
@@ -181,4 +208,4 @@ We develop computational tools, spectral resources, and reproducible workflows f
 
 ## Collaborations &amp; Licensing
 
-Several distributed binaries (**QUACK**, **mzforge**, **MASSter**, **FLUXXY**, and **LipidOracle**) are provided for academic and noncommercial use under their respective repository licenses. For research collaborations, expanded access, or commercial licensing inquiries, please visit the [Zamboni Lab website](https://imsb.ethz.ch/research/zamboni.html).
+Several distributed binaries (**MASSter**, **LipidOracle**, **FLUXXY**, **mzforge**, and **QUACK**) are provided for academic and noncommercial use under their respective repository licenses. For research collaborations, expanded access, or commercial licensing inquiries, please visit the [Zamboni Lab website](https://imsb.ethz.ch/research/zamboni.html).
