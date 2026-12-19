@@ -12,21 +12,33 @@ We develop computational tools, spectral resources, and reproducible workflows f
   <tr>
     <td align="center" width="160">
       <a href="https://github.com/zamboni-lab/masster-dist">
-        <img src="./assets/masster.jpg" alt="MASSter logo" width="84">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/masster-icon-dark-transparent.svg">
+          <source media="(prefers-color-scheme: light)" srcset="./assets/masster-icon-light-transparent.svg">
+          <img src="./assets/masster-icon-light-transparent.svg" alt="MASSter logo" width="84">
+        </picture>
       </a><br>
       <a href="https://github.com/zamboni-lab/masster-dist"><strong>MASSter</strong></a><br>
       <sub>Untargeted LC-MS/MS engine</sub>
     </td>
     <td align="center" width="160">
       <a href="https://github.com/zamboni-lab/lipidoracle">
-        <img src="./assets/lipidoracle.png" alt="LipidOracle logo" width="84">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/lipidoracle-icon-dark-transparent.svg">
+          <source media="(prefers-color-scheme: light)" srcset="./assets/lipidoracle-icon-light-transparent.svg">
+          <img src="./assets/lipidoracle-icon-light-transparent.svg" alt="LipidOracle logo" width="84">
+        </picture>
       </a><br>
       <a href="https://github.com/zamboni-lab/lipidoracle"><strong>LipidOracle</strong></a><br>
       <sub>Ambiguity-aware lipidomics</sub>
     </td>
     <td align="center" width="160">
       <a href="https://github.com/zamboni-lab/fluxxy-dist">
-        <img src="./assets/fluxxy.png" alt="FLUXXY logo" width="84">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/fluxxy-icon-dark-transparent.svg">
+          <source media="(prefers-color-scheme: light)" srcset="./assets/fluxxy-icon-light-transparent.svg">
+          <img src="./assets/fluxxy-icon-light-transparent.svg" alt="FLUXXY logo" width="84">
+        </picture>
       </a><br>
       <a href="https://github.com/zamboni-lab/fluxxy-dist"><strong>FLUXXY</strong></a><br>
       <sub><sup>13</sup>C-MFA &amp; INST-MFA engine</sub>
@@ -34,9 +46,9 @@ We develop computational tools, spectral resources, and reproducible workflows f
     <td align="center" width="160">
       <a href="https://github.com/zamboni-lab/mzforge-dist">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="./assets/mzforge-dark.png">
-          <source media="(prefers-color-scheme: light)" srcset="./assets/mzforge-light.png">
-          <img src="./assets/mzforge-light.png" alt="mzforge logo" width="84">
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/mzforge-icon-dark-transparent.svg">
+          <source media="(prefers-color-scheme: light)" srcset="./assets/mzforge-icon-light-transparent.svg">
+          <img src="./assets/mzforge-icon-light-transparent.svg" alt="mzforge logo" width="84">
         </picture>
       </a><br>
       <a href="https://github.com/zamboni-lab/mzforge-dist"><strong>mzforge</strong></a><br>
@@ -44,7 +56,11 @@ We develop computational tools, spectral resources, and reproducible workflows f
     </td>
     <td align="center" width="160">
       <a href="https://github.com/zamboni-lab/quack-dist">
-        <img src="./assets/quack.png" alt="QUACK logo" width="84">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/quack-icon-dark-transparent.svg">
+          <source media="(prefers-color-scheme: light)" srcset="./assets/quack-icon-light-transparent.svg">
+          <img src="./assets/quack-icon-light-transparent.svg" alt="QUACK logo" width="84">
+        </picture>
       </a><br>
       <a href="https://github.com/zamboni-lab/quack-dist"><strong>QUACK</strong></a><br>
       <sub>Quantum-chemical MS/MS, CCS &amp; RT</sub>
@@ -60,7 +76,11 @@ We develop computational tools, spectral resources, and reproducible workflows f
   <tr>
     <td align="center" width="96">
       <a href="https://github.com/zamboni-lab/masster-dist">
-        <img src="./assets/masster.jpg" alt="MASSter logo" width="76">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/masster-icon-dark-transparent.svg">
+          <source media="(prefers-color-scheme: light)" srcset="./assets/masster-icon-light-transparent.svg">
+          <img src="./assets/masster-icon-light-transparent.svg" alt="MASSter logo" width="76">
+        </picture>
       </a>
     </td>
     <td>
@@ -73,9 +93,9 @@ We develop computational tools, spectral resources, and reproducible workflows f
     <td align="center" width="96">
       <a href="https://github.com/zamboni-lab/mzforge-dist">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="./assets/mzforge-dark.png">
-          <source media="(prefers-color-scheme: light)" srcset="./assets/mzforge-light.png">
-          <img src="./assets/mzforge-light.png" alt="mzforge logo" width="76">
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/mzforge-icon-dark-transparent.svg">
+          <source media="(prefers-color-scheme: light)" srcset="./assets/mzforge-icon-light-transparent.svg">
+          <img src="./assets/mzforge-icon-light-transparent.svg" alt="mzforge logo" width="76">
         </picture>
       </a>
     </td>
@@ -101,7 +121,11 @@ We develop computational tools, spectral resources, and reproducible workflows f
   <tr>
     <td align="center" width="96">
       <a href="https://github.com/zamboni-lab/lipidoracle">
-        <img src="./assets/lipidoracle.png" alt="LipidOracle logo" width="76">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/lipidoracle-icon-dark-transparent.svg">
+          <source media="(prefers-color-scheme: light)" srcset="./assets/lipidoracle-icon-light-transparent.svg">
+          <img src="./assets/lipidoracle-icon-light-transparent.svg" alt="LipidOracle logo" width="76">
+        </picture>
       </a>
     </td>
     <td>
@@ -113,7 +137,11 @@ We develop computational tools, spectral resources, and reproducible workflows f
   <tr>
     <td align="center" width="96">
       <a href="https://github.com/zamboni-lab/quack-dist">
-        <img src="./assets/quack.png" alt="QUACK logo" width="76">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/quack-icon-dark-transparent.svg">
+          <source media="(prefers-color-scheme: light)" srcset="./assets/quack-icon-light-transparent.svg">
+          <img src="./assets/quack-icon-light-transparent.svg" alt="QUACK logo" width="76">
+        </picture>
       </a>
     </td>
     <td>
@@ -129,7 +157,15 @@ We develop computational tools, spectral resources, and reproducible workflows f
     </td>
   </tr>
   <tr>
-    <td align="center" width="96"></td>
+    <td align="center" width="96">
+      <a href="https://github.com/zamboni-lab/MultiMS2">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/multims2-icon-dark-transparent.svg">
+          <source media="(prefers-color-scheme: light)" srcset="./assets/multims2-icon-light-transparent.svg">
+          <img src="./assets/multims2-icon-light-transparent.svg" alt="MultiMS2 logo" width="76">
+        </picture>
+      </a>
+    </td>
     <td>
       <a href="https://github.com/zamboni-lab/MultiMS2"><strong>MultiMS2</strong></a> · <code>Spectral Library</code><br>
       Curated multi-modal (<code>CID</code> &amp; <code>EAD</code>), multi-energy, dual-polarity MS/MS spectral library for metabolite annotation and ML model development (<a href="https://doi.org/10.5281/zenodo.17417088">Zenodo</a>).
@@ -152,7 +188,11 @@ We develop computational tools, spectral resources, and reproducible workflows f
   <tr>
     <td align="center" width="96">
       <a href="https://github.com/zamboni-lab/fluxxy-dist">
-        <img src="./assets/fluxxy.png" alt="FLUXXY logo" width="76">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/fluxxy-icon-dark-transparent.svg">
+          <source media="(prefers-color-scheme: light)" srcset="./assets/fluxxy-icon-light-transparent.svg">
+          <img src="./assets/fluxxy-icon-light-transparent.svg" alt="FLUXXY logo" width="76">
+        </picture>
       </a>
     </td>
     <td>
