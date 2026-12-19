@@ -89,7 +89,6 @@ We develop computational tools, spectral resources, and reproducible workflows f
 | Repository | Stack | Description |
 | :--- | :--- | :--- |
 | **[SLAW](https://github.com/zamboni-lab/SLAW)** | R / Docker | Scalable, self-optimizing containerized processing workflow for untargeted DDA LC-MS data (predecessor to MASSter; [Anal. Chem. 2021](https://doi.org/10.1021/acs.analchem.1c02687)). |
-| **[pymztab](https://github.com/zamboni-lab/pymztab)** | Python | Python library for reading, writing, and working with `mzTab-M` metabolomics reporting files. |
 
 ---
 
