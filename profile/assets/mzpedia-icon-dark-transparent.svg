@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <defs>
+    <!-- Flat cel-shading clip paths for circular knowledge-graph nodes -->
+    <clipPath id="clip-n1"><circle cx="196" cy="558" r="46"/></clipPath>
+    <clipPath id="clip-n2"><circle cx="348" cy="396" r="62"/></clipPath>
+    <clipPath id="clip-n3"><circle cx="512" cy="214" r="78"/></clipPath>
+    <clipPath id="clip-n4"><circle cx="676" cy="352" r="62"/></clipPath>
+    <clipPath id="clip-n5"><circle cx="828" cy="516" r="46"/></clipPath>
+  </defs>
+
+  <!-- Subtle steel fulcrum pedestal (echoes EBIMA architectural base) -->
+  <g>
+    <polygon points="444,812 580,812 612,884 412,884" fill="#6D85A3"/>
+    <polygon points="448,816 512,816 512,880 418,880" fill="#B8CBE0"/>
+    <polygon points="512,816 576,816 606,880 512,880" fill="#465D7A"/>
+    <polygon points="444,812 580,812 612,884 412,884" fill="none" stroke="#182436" stroke-width="10" stroke-linejoin="round"/>
+  </g>
+
+  <!-- Bold geometric knowledge-graph connecting edges (drawn behind peaks & nodes) -->
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <!-- Subtle dark seam contour -->
+    <polyline points="196,558 348,396 512,214 676,352 828,516" fill="none" stroke="#182436" stroke-width="40"/>
+    <!-- Mid steel beam -->
+    <polyline points="196,558 348,396 512,214 676,352 828,516" fill="none" stroke="#7D96B5" stroke-width="24"/>
+    <!-- Bright upper bevel facet -->
+    <polyline points="191,552 343,390 512,205 681,346 833,510" fill="none" stroke="#D2DFEE" stroke-width="8"/>
+  </g>
+
+  <!-- Vertical mass-spectrum peaks (2-facet flat cel-shading, matching EBIMA/MultiMS2 dark) -->
+  <!-- Peak 1: outer left (architectural steel) -->
+  <g>
+    <rect x="173" y="558" width="23" height="198" fill="#C4D4E6"/>
+    <rect x="196" y="558" width="23" height="198" fill="#647D9C"/>
+    <rect x="173" y="558" width="46" height="198" fill="none" stroke="#182436" stroke-width="10" stroke-linejoin="round"/>
+  </g>
+  <!-- Peak 5: outer right (architectural steel) -->
+  <g>
+    <rect x="805" y="516" width="23" height="240" fill="#C4D4E6"/>
+    <rect x="828" y="516" width="23" height="240" fill="#647D9C"/>
+    <rect x="805" y="516" width="46" height="240" fill="none" stroke="#182436" stroke-width="10" stroke-linejoin="round"/>
+  </g>
+  <!-- Peak 2: mid-left (Wikidata green #339966) -->
+  <g>
+    <rect x="322" y="396" width="26" height="360" fill="#5ED498"/>
+    <rect x="348" y="396" width="26" height="360" fill="#2A8055"/>
+    <rect x="322" y="396" width="52" height="360" fill="none" stroke="#182436" stroke-width="10" stroke-linejoin="round"/>
+  </g>
+  <!-- Peak 4: mid-right (Wikidata red #990000 / lifted) -->
+  <g>
+    <rect x="650" y="352" width="26" height="404" fill="#E35252"/>
+    <rect x="676" y="352" width="26" height="404" fill="#A31616"/>
+    <rect x="650" y="352" width="52" height="404" fill="none" stroke="#182436" stroke-width="10" stroke-linejoin="round"/>
+  </g>
+  <!-- Peak 3: center hub (Wikidata blue #006699 / lifted) -->
+  <g>
+    <rect x="482" y="214" width="30" height="542" fill="#45B2E6"/>
+    <rect x="512" y="214" width="30" height="542" fill="#006699"/>
+    <rect x="482" y="214" width="60" height="542" fill="none" stroke="#182436" stroke-width="10" stroke-linejoin="round"/>
+  </g>
+
+  <!-- Sculpted chamfered steel baseline bar -->
+  <g>
+    <polygon points="122,748 902,748 924,770 924,798 902,818 122,818 100,798 100,770" fill="#7B93B0"/>
+    <!-- Bright top bevel facet -->
+    <polygon points="124,752 900,752 920,772 104,772" fill="#DDE7F2"/>
+    <!-- Dark underside shadow facet -->
+    <polygon points="104,794 920,794 900,814 124,814" fill="#4B6380"/>
+    <!-- Crisp seam contour -->
+    <polygon points="122,748 902,748 924,770 924,798 902,818 122,818 100,798 100,770" fill="none" stroke="#182436" stroke-width="10" stroke-linejoin="round"/>
+  </g>
+
+  <!-- Knowledge-graph nodes (clean flat faceted circles, sleek seam contour) -->
+  <!-- Node 1: steel -->
+  <g>
+    <g clip-path="url(#clip-n1)">
+      <circle cx="196" cy="558" r="46" fill="#8EA5C2"/>
+      <polygon points="130,618 242,488 130,488" fill="#D5E2F0"/>
+      <polygon points="172,626 266,530 266,626" fill="#526B8A"/>
+    </g>
+    <circle cx="196" cy="558" r="46" fill="none" stroke="#182436" stroke-width="10"/>
+  </g>
+
+  <!-- Node 5: steel -->
+  <g>
+    <g clip-path="url(#clip-n5)">
+      <circle cx="828" cy="516" r="46" fill="#8EA5C2"/>
+      <polygon points="762,576 874,446 762,446" fill="#D5E2F0"/>
+      <polygon points="804,584 898,488 898,584" fill="#526B8A"/>
+    </g>
+    <circle cx="828" cy="516" r="46" fill="none" stroke="#182436" stroke-width="10"/>
+  </g>
+
+  <!-- Node 2: Wikidata green (#339966) -->
+  <g>
+    <g clip-path="url(#clip-n2)">
+      <circle cx="348" cy="396" r="62" fill="#339966"/>
+      <polygon points="264,476 410,308 264,308" fill="#5ED498"/>
+      <polygon points="318,482 436,364 436,482" fill="#23734B"/>
+      <circle cx="348" cy="396" r="19" fill="#E3F7EC"/>
+    </g>
+    <circle cx="348" cy="396" r="62" fill="none" stroke="#182436" stroke-width="10"/>
+  </g>
+
+  <!-- Node 4: Wikidata red (#990000 / lifted) -->
+  <g>
+    <g clip-path="url(#clip-n4)">
+      <circle cx="676" cy="352" r="62" fill="#B81D1D"/>
+      <polygon points="592,432 738,264 592,264" fill="#E35252"/>
+      <polygon points="646,438 764,320 764,438" fill="#850E0E"/>
+      <circle cx="676" cy="352" r="19" fill="#FDE4E4"/>
+    </g>
+    <circle cx="676" cy="352" r="62" fill="none" stroke="#182436" stroke-width="10"/>
+  </g>
+
+  <!-- Node 3: Wikidata blue center hub (#006699 / lifted) -->
+  <g>
+    <g clip-path="url(#clip-n3)">
+      <circle cx="512" cy="214" r="78" fill="#0077B3"/>
+      <polygon points="410,312 588,108 410,108" fill="#45B2E6"/>
+      <polygon points="476,322 618,178 618,322" fill="#00527A"/>
+      <circle cx="512" cy="214" r="24" fill="#E6F5FC"/>
+    </g>
+    <circle cx="512" cy="214" r="78" fill="none" stroke="#182436" stroke-width="11"/>
+  </g>
+</svg>

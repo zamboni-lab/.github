@@ -2,7 +2,7 @@
 
 **Institute of Molecular Systems Biology (IMSB) · ETH Zurich**
 
-We develop computational tools, spectral resources, and reproducible workflows for mass spectrometry, untargeted metabolomics, lipidomics, and metabolic flux analysis. Below is an overview of all public repositories maintained by the Zamboni Lab.
+We develop computational tools, spectral resources, and reproducible workflows for mass spectrometry, untargeted metabolomics, lipidomics, and metabolic flux analysis. Below is an overview of the software suites and repositories maintained by the Zamboni Lab.
 
 [Lab Website](https://imsb.ethz.ch/research/zamboni.html) · [Metabolomics Blog](https://metabolomics.blog) · [All Public Repositories](https://github.com/orgs/zamboni-lab/repositories?type=public)
 
@@ -43,6 +43,8 @@ We develop computational tools, spectral resources, and reproducible workflows f
       <a href="https://github.com/zamboni-lab/fluxxy-dist"><strong>FLUXXY</strong></a><br>
       <sub><sup>13</sup>C-MFA &amp; INST-MFA engine</sub>
     </td>
+  </tr>
+  <tr>
     <td align="center" width="160">
       <a href="https://github.com/zamboni-lab/mzforge-dist">
         <picture>
@@ -64,6 +66,17 @@ We develop computational tools, spectral resources, and reproducible workflows f
       </a><br>
       <a href="https://github.com/zamboni-lab/quack-dist"><strong>QUACK</strong></a><br>
       <sub>Quantum-chemical MS/MS, CCS &amp; RT</sub>
+    </td>
+    <td align="center" width="160">
+      <a href="https://github.com/zamboni-lab/mzpedia">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/mzpedia-icon-dark-transparent.svg">
+          <source media="(prefers-color-scheme: light)" srcset="./assets/mzpedia-icon-light-transparent.svg">
+          <img src="./assets/mzpedia-icon-light-transparent.svg" alt="mzpedia logo" width="84">
+        </picture>
+      </a><br>
+      <a href="https://github.com/zamboni-lab/mzpedia"><strong>mzpedia</strong></a><br>
+      <sub>MS metabolomics knowledge graph</sub>
     </td>
   </tr>
 </table>
@@ -176,6 +189,65 @@ We develop computational tools, spectral resources, and reproducible workflows f
     <td>
       <a href="https://github.com/zamboni-lab/smartclass"><strong>smartclass</strong></a> · <code>Python</code><br>
       Toolkit and Wikidata-linked resource for classifying chemical structures and chemical class hierarchies with SMARTS patterns (<a href="https://zamboni-lab.github.io/smartclass/">Docs</a>).
+    </td>
+  </tr>
+</table>
+
+---
+
+## Knowledge Graphs &amp; Semantic Metabolomics
+
+<sub>The <strong>mzpedia</strong> suite is currently private during active development.</sub>
+
+<table>
+  <tr>
+    <td align="center" width="96">
+      <a href="https://github.com/zamboni-lab/mzpedia">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/mzpedia-icon-dark-transparent.svg">
+          <source media="(prefers-color-scheme: light)" srcset="./assets/mzpedia-icon-light-transparent.svg">
+          <img src="./assets/mzpedia-icon-light-transparent.svg" alt="mzpedia logo" width="76">
+        </picture>
+      </a>
+    </td>
+    <td>
+      <a href="https://github.com/zamboni-lab/mzpedia"><strong>mzpedia</strong></a> · <code>Python</code> <code>LinkML</code> <code>OWL / SHACL</code> <code>Docker</code><br>
+      End-to-end untargeted mass spectrometry metabolomics knowledge graph: LinkML single source of truth, OWL 2 DL ontology, SHACL/ShEx shapes, Lean verification, and Docker Compose orchestration (<a href="https://zamboni-lab.github.io/mzpedia/">Docs</a>).
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="96"></td>
+    <td>
+      <a href="https://github.com/zamboni-lab/mzpedia-io"><strong>mzpedia-io</strong></a> · <code>Python</code> <code>CLI</code><br>
+      Stage A converters transforming mzML, spectral libraries, TIMA/EBIMA, ENPKG, and ISA-Tab into validated PSI <code>mzTab-M 2.1.0-M</code> (<code>MzTabBundle</code>) and RO-Crate 1.2 archives.
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="96"></td>
+    <td>
+      <a href="https://github.com/zamboni-lab/mzpedia-core"><strong>mzpedia-core</strong></a> · <code>Python</code><br>
+      Stage B framework-free Python SDK: LinkML-compiled domain models, chemistry and spectral similarity kernels, calibrated Bayesian L1–L6 SEPIO structural elucidation, Wikidata/ChEBI/FastMASST linking, and RDF/SHACL/SSSOM/VoID export.
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="96"></td>
+    <td>
+      <a href="https://github.com/zamboni-lab/mzpedia-platform"><strong>mzpedia-platform</strong></a> · <code>Python</code> <code>FastAPI</code> <code>SPARQL</code><br>
+      Stage B Linked Open Data runtime, NeoWiki 3-way curation ledger, QLever Graph Store CLI, W3C Cool URI / DX-PROF endpoints, and federated MS SPARQL <code>SERVICE</code> (<code>/service/ms</code>).
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="96"></td>
+    <td>
+      <a href="https://github.com/zamboni-lab/mzpedia-sparql-examples"><strong>mzpedia-sparql-examples</strong></a> · <code>SPARQL</code> <code>SHACL</code><br>
+      Catalog of 73 SIB-compliant <code>sh:SPARQLExecutable</code> SPARQL 1.1 competency queries for the mzpedia knowledge graph (<a href="https://zamboni-lab.github.io/mzpedia-sparql-examples/">Docs</a>).
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="96"></td>
+    <td>
+      <a href="https://github.com/zamboni-lab/mzpedia-presentations"><strong>mzpedia-presentations</strong></a> · <code>Quarto</code> <code>Reveal.js</code><br>
+      Talks, Quarto Reveal.js slide decks, and shared visual assets for mzpedia.
     </td>
   </tr>
 </table>
