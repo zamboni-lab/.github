@@ -13,9 +13,9 @@ We develop computational tools, spectral resources, and reproducible workflows f
     <td align="center" width="160">
       <a href="https://github.com/zamboni-lab/masster-dist">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/zamboni-lab/.github/main/profile/assets/masster-icon-dark-transparent.png">
-          <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/zamboni-lab/.github/main/profile/assets/masster-icon-light-transparent.png">
-          <img src="https://raw.githubusercontent.com/zamboni-lab/.github/main/profile/assets/masster-icon-light-transparent.png" alt="MASSter logo" width="84" height="84">
+          <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/zamboni-lab/.github/main/profile/assets/masster-icon-dark-transparent.svg">
+          <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/zamboni-lab/.github/main/profile/assets/masster-icon-light-transparent.svg">
+          <img src="https://raw.githubusercontent.com/zamboni-lab/.github/main/profile/assets/masster-icon-light-transparent.svg" alt="MASSter logo" width="84" height="84">
         </picture>
       </a><br>
       <a href="https://github.com/zamboni-lab/masster-dist"><strong>MASSter</strong></a><br>
@@ -24,9 +24,9 @@ We develop computational tools, spectral resources, and reproducible workflows f
     <td align="center" width="160">
       <a href="https://github.com/zamboni-lab/lipidoracle">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/zamboni-lab/.github/main/profile/assets/lipidoracle-icon-dark-transparent.png">
-          <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/zamboni-lab/.github/main/profile/assets/lipidoracle-icon-light-transparent.png">
-          <img src="https://raw.githubusercontent.com/zamboni-lab/.github/main/profile/assets/lipidoracle-icon-light-transparent.png" alt="LipidOracle logo" width="84" height="84">
+          <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/zamboni-lab/.github/main/profile/assets/lipidoracle-icon-dark-transparent.svg">
+          <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/zamboni-lab/.github/main/profile/assets/lipidoracle-icon-light-transparent.svg">
+          <img src="https://raw.githubusercontent.com/zamboni-lab/.github/main/profile/assets/lipidoracle-icon-light-transparent.svg" alt="LipidOracle logo" width="84" height="84">
         </picture>
       </a><br>
       <a href="https://github.com/zamboni-lab/lipidoracle"><strong>LipidOracle</strong></a><br>
@@ -35,9 +35,9 @@ We develop computational tools, spectral resources, and reproducible workflows f
     <td align="center" width="160">
       <a href="https://github.com/zamboni-lab/fluxxy-dist">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/zamboni-lab/.github/main/profile/assets/fluxxy-icon-dark-transparent.png">
-          <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/zamboni-lab/.github/main/profile/assets/fluxxy-icon-light-transparent.png">
-          <img src="https://raw.githubusercontent.com/zamboni-lab/.github/main/profile/assets/fluxxy-icon-light-transparent.png" alt="FLUXXY logo" width="84" height="84">
+          <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/zamboni-lab/.github/main/profile/assets/fluxxy-icon-dark-transparent.svg">
+          <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/zamboni-lab/.github/main/profile/assets/fluxxy-icon-light-transparent.svg">
+          <img src="https://raw.githubusercontent.com/zamboni-lab/.github/main/profile/assets/fluxxy-icon-light-transparent.svg" alt="FLUXXY logo" width="84" height="84">
         </picture>
       </a><br>
       <a href="https://github.com/zamboni-lab/fluxxy-dist"><strong>FLUXXY</strong></a><br>
@@ -48,9 +48,9 @@ We develop computational tools, spectral resources, and reproducible workflows f
     <td align="center" width="160">
       <a href="https://github.com/zamboni-lab/mzforge-dist">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/zamboni-lab/.github/main/profile/assets/mzforge-icon-dark-transparent.png">
-          <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/zamboni-lab/.github/main/profile/assets/mzforge-icon-light-transparent.png">
-          <img src="https://raw.githubusercontent.com/zamboni-lab/.github/main/profile/assets/mzforge-icon-light-transparent.png" alt="mzforge logo" width="84" height="84">
+          <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/zamboni-lab/.github/main/profile/assets/mzforge-icon-dark-transparent.svg">
+          <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/zamboni-lab/.github/main/profile/assets/mzforge-icon-light-transparent.svg">
+          <img src="https://raw.githubusercontent.com/zamboni-lab/.github/main/profile/assets/mzforge-icon-light-transparent.svg" alt="mzforge logo" width="84" height="84">
         </picture>
       </a><br>
       <a href="https://github.com/zamboni-lab/mzforge-dist"><strong>mzforge</strong></a><br>
@@ -59,9 +59,9 @@ We develop computational tools, spectral resources, and reproducible workflows f
     <td align="center" width="160">
       <a href="https://github.com/zamboni-lab/quack-dist">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/zamboni-lab/.github/main/profile/assets/quack-icon-dark-transparent.png">
-          <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/zamboni-lab/.github/main/profile/assets/quack-icon-light-transparent.png">
-          <img src="https://raw.githubusercontent.com/zamboni-lab/.github/main/profile/assets/quack-icon-light-transparent.png" alt="QUACK logo" width="84" height="84">
+          <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/zamboni-lab/.github/main/profile/assets/quack-icon-dark-transparent.svg">
+          <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/zamboni-lab/.github/main/profile/assets/quack-icon-light-transparent.svg">
+          <img src="https://raw.githubusercontent.com/zamboni-lab/.github/main/profile/assets/quack-icon-light-transparent.svg" alt="QUACK logo" width="84" height="84">
         </picture>
       </a><br>
       <a href="https://github.com/zamboni-lab/quack-dist"><strong>QUACK</strong></a><br>
@@ -70,9 +70,9 @@ We develop computational tools, spectral resources, and reproducible workflows f
     <td align="center" width="160">
       <a href="https://github.com/zamboni-lab/mzpedia">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/zamboni-lab/.github/main/profile/assets/mzpedia-icon-dark-transparent.png">
-          <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/zamboni-lab/.github/main/profile/assets/mzpedia-icon-light-transparent.png">
-          <img src="https://raw.githubusercontent.com/zamboni-lab/.github/main/profile/assets/mzpedia-icon-light-transparent.png" alt="mzpedia logo" width="84" height="84">
+          <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/zamboni-lab/.github/main/profile/assets/mzpedia-icon-dark-transparent.svg">
+          <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/zamboni-lab/.github/main/profile/assets/mzpedia-icon-light-transparent.svg">
+          <img src="https://raw.githubusercontent.com/zamboni-lab/.github/main/profile/assets/mzpedia-icon-light-transparent.svg" alt="mzpedia logo" width="84" height="84">
         </picture>
       </a><br>
       <a href="https://github.com/zamboni-lab/mzpedia"><strong>mzpedia</strong></a><br>
@@ -90,9 +90,9 @@ We develop computational tools, spectral resources, and reproducible workflows f
     <td align="center" width="96">
       <a href="https://github.com/zamboni-lab/masster-dist">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/zamboni-lab/.github/main/profile/assets/masster-icon-dark-transparent.png">
-          <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/zamboni-lab/.github/main/profile/assets/masster-icon-light-transparent.png">
-          <img src="https://raw.githubusercontent.com/zamboni-lab/.github/main/profile/assets/masster-icon-light-transparent.png" alt="MASSter logo" width="76" height="76">
+          <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/zamboni-lab/.github/main/profile/assets/masster-icon-dark-transparent.svg">
+          <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/zamboni-lab/.github/main/profile/assets/masster-icon-light-transparent.svg">
+          <img src="https://raw.githubusercontent.com/zamboni-lab/.github/main/profile/assets/masster-icon-light-transparent.svg" alt="MASSter logo" width="76" height="76">
         </picture>
       </a>
     </td>
@@ -106,9 +106,9 @@ We develop computational tools, spectral resources, and reproducible workflows f
     <td align="center" width="96">
       <a href="https://github.com/zamboni-lab/mzforge-dist">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/zamboni-lab/.github/main/profile/assets/mzforge-icon-dark-transparent.png">
-          <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/zamboni-lab/.github/main/profile/assets/mzforge-icon-light-transparent.png">
-          <img src="https://raw.githubusercontent.com/zamboni-lab/.github/main/profile/assets/mzforge-icon-light-transparent.png" alt="mzforge logo" width="76" height="76">
+          <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/zamboni-lab/.github/main/profile/assets/mzforge-icon-dark-transparent.svg">
+          <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/zamboni-lab/.github/main/profile/assets/mzforge-icon-light-transparent.svg">
+          <img src="https://raw.githubusercontent.com/zamboni-lab/.github/main/profile/assets/mzforge-icon-light-transparent.svg" alt="mzforge logo" width="76" height="76">
         </picture>
       </a>
     </td>
@@ -135,9 +135,9 @@ We develop computational tools, spectral resources, and reproducible workflows f
     <td align="center" width="96">
       <a href="https://github.com/zamboni-lab/lipidoracle">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/zamboni-lab/.github/main/profile/assets/lipidoracle-icon-dark-transparent.png">
-          <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/zamboni-lab/.github/main/profile/assets/lipidoracle-icon-light-transparent.png">
-          <img src="https://raw.githubusercontent.com/zamboni-lab/.github/main/profile/assets/lipidoracle-icon-light-transparent.png" alt="LipidOracle logo" width="76" height="76">
+          <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/zamboni-lab/.github/main/profile/assets/lipidoracle-icon-dark-transparent.svg">
+          <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/zamboni-lab/.github/main/profile/assets/lipidoracle-icon-light-transparent.svg">
+          <img src="https://raw.githubusercontent.com/zamboni-lab/.github/main/profile/assets/lipidoracle-icon-light-transparent.svg" alt="LipidOracle logo" width="76" height="76">
         </picture>
       </a>
     </td>
@@ -151,9 +151,9 @@ We develop computational tools, spectral resources, and reproducible workflows f
     <td align="center" width="96">
       <a href="https://github.com/zamboni-lab/quack-dist">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/zamboni-lab/.github/main/profile/assets/quack-icon-dark-transparent.png">
-          <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/zamboni-lab/.github/main/profile/assets/quack-icon-light-transparent.png">
-          <img src="https://raw.githubusercontent.com/zamboni-lab/.github/main/profile/assets/quack-icon-light-transparent.png" alt="QUACK logo" width="76" height="76">
+          <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/zamboni-lab/.github/main/profile/assets/quack-icon-dark-transparent.svg">
+          <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/zamboni-lab/.github/main/profile/assets/quack-icon-light-transparent.svg">
+          <img src="https://raw.githubusercontent.com/zamboni-lab/.github/main/profile/assets/quack-icon-light-transparent.svg" alt="QUACK logo" width="76" height="76">
         </picture>
       </a>
     </td>
@@ -173,9 +173,9 @@ We develop computational tools, spectral resources, and reproducible workflows f
     <td align="center" width="96">
       <a href="https://github.com/zamboni-lab/MultiMS2">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/zamboni-lab/.github/main/profile/assets/multims2-icon-dark-transparent.png">
-          <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/zamboni-lab/.github/main/profile/assets/multims2-icon-light-transparent.png">
-          <img src="https://raw.githubusercontent.com/zamboni-lab/.github/main/profile/assets/multims2-icon-light-transparent.png" alt="MultiMS2 logo" width="76" height="76">
+          <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/zamboni-lab/.github/main/profile/assets/multims2-icon-dark-transparent.svg">
+          <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/zamboni-lab/.github/main/profile/assets/multims2-icon-light-transparent.svg">
+          <img src="https://raw.githubusercontent.com/zamboni-lab/.github/main/profile/assets/multims2-icon-light-transparent.svg" alt="MultiMS2 logo" width="76" height="76">
         </picture>
       </a>
     </td>
@@ -204,9 +204,9 @@ We develop computational tools, spectral resources, and reproducible workflows f
     <td align="center" width="96">
       <a href="https://github.com/zamboni-lab/mzpedia">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/zamboni-lab/.github/main/profile/assets/mzpedia-icon-dark-transparent.png">
-          <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/zamboni-lab/.github/main/profile/assets/mzpedia-icon-light-transparent.png">
-          <img src="https://raw.githubusercontent.com/zamboni-lab/.github/main/profile/assets/mzpedia-icon-light-transparent.png" alt="mzpedia logo" width="76" height="76">
+          <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/zamboni-lab/.github/main/profile/assets/mzpedia-icon-dark-transparent.svg">
+          <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/zamboni-lab/.github/main/profile/assets/mzpedia-icon-light-transparent.svg">
+          <img src="https://raw.githubusercontent.com/zamboni-lab/.github/main/profile/assets/mzpedia-icon-light-transparent.svg" alt="mzpedia logo" width="76" height="76">
         </picture>
       </a>
     </td>
@@ -219,9 +219,9 @@ We develop computational tools, spectral resources, and reproducible workflows f
     <td align="center" width="96">
       <a href="https://github.com/zamboni-lab/mzpedia-io">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/zamboni-lab/.github/main/profile/assets/mzpedia-io-icon-dark-transparent.png">
-          <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/zamboni-lab/.github/main/profile/assets/mzpedia-io-icon-light-transparent.png">
-          <img src="https://raw.githubusercontent.com/zamboni-lab/.github/main/profile/assets/mzpedia-io-icon-light-transparent.png" alt="mzpedia-io logo" width="64" height="64">
+          <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/zamboni-lab/.github/main/profile/assets/mzpedia-io-icon-dark-transparent.svg">
+          <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/zamboni-lab/.github/main/profile/assets/mzpedia-io-icon-light-transparent.svg">
+          <img src="https://raw.githubusercontent.com/zamboni-lab/.github/main/profile/assets/mzpedia-io-icon-light-transparent.svg" alt="mzpedia-io logo" width="64" height="64">
         </picture>
       </a>
     </td>
@@ -234,9 +234,9 @@ We develop computational tools, spectral resources, and reproducible workflows f
     <td align="center" width="96">
       <a href="https://github.com/zamboni-lab/mzpedia-core">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/zamboni-lab/.github/main/profile/assets/mzpedia-core-icon-dark-transparent.png">
-          <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/zamboni-lab/.github/main/profile/assets/mzpedia-core-icon-light-transparent.png">
-          <img src="https://raw.githubusercontent.com/zamboni-lab/.github/main/profile/assets/mzpedia-core-icon-light-transparent.png" alt="mzpedia-core logo" width="64" height="64">
+          <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/zamboni-lab/.github/main/profile/assets/mzpedia-core-icon-dark-transparent.svg">
+          <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/zamboni-lab/.github/main/profile/assets/mzpedia-core-icon-light-transparent.svg">
+          <img src="https://raw.githubusercontent.com/zamboni-lab/.github/main/profile/assets/mzpedia-core-icon-light-transparent.svg" alt="mzpedia-core logo" width="64" height="64">
         </picture>
       </a>
     </td>
@@ -249,9 +249,9 @@ We develop computational tools, spectral resources, and reproducible workflows f
     <td align="center" width="96">
       <a href="https://github.com/zamboni-lab/mzpedia-platform">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/zamboni-lab/.github/main/profile/assets/mzpedia-platform-icon-dark-transparent.png">
-          <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/zamboni-lab/.github/main/profile/assets/mzpedia-platform-icon-light-transparent.png">
-          <img src="https://raw.githubusercontent.com/zamboni-lab/.github/main/profile/assets/mzpedia-platform-icon-light-transparent.png" alt="mzpedia-platform logo" width="64" height="64">
+          <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/zamboni-lab/.github/main/profile/assets/mzpedia-platform-icon-dark-transparent.svg">
+          <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/zamboni-lab/.github/main/profile/assets/mzpedia-platform-icon-light-transparent.svg">
+          <img src="https://raw.githubusercontent.com/zamboni-lab/.github/main/profile/assets/mzpedia-platform-icon-light-transparent.svg" alt="mzpedia-platform logo" width="64" height="64">
         </picture>
       </a>
     </td>
@@ -264,9 +264,9 @@ We develop computational tools, spectral resources, and reproducible workflows f
     <td align="center" width="96">
       <a href="https://github.com/zamboni-lab/mzpedia-sparql-examples">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/zamboni-lab/.github/main/profile/assets/mzpedia-sparql-examples-icon-dark-transparent.png">
-          <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/zamboni-lab/.github/main/profile/assets/mzpedia-sparql-examples-icon-light-transparent.png">
-          <img src="https://raw.githubusercontent.com/zamboni-lab/.github/main/profile/assets/mzpedia-sparql-examples-icon-light-transparent.png" alt="mzpedia-sparql-examples logo" width="64" height="64">
+          <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/zamboni-lab/.github/main/profile/assets/mzpedia-sparql-examples-icon-dark-transparent.svg">
+          <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/zamboni-lab/.github/main/profile/assets/mzpedia-sparql-examples-icon-light-transparent.svg">
+          <img src="https://raw.githubusercontent.com/zamboni-lab/.github/main/profile/assets/mzpedia-sparql-examples-icon-light-transparent.svg" alt="mzpedia-sparql-examples logo" width="64" height="64">
         </picture>
       </a>
     </td>
@@ -279,9 +279,9 @@ We develop computational tools, spectral resources, and reproducible workflows f
     <td align="center" width="96">
       <a href="https://github.com/zamboni-lab/mzpedia-presentations">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/zamboni-lab/.github/main/profile/assets/mzpedia-presentations-icon-dark-transparent.png">
-          <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/zamboni-lab/.github/main/profile/assets/mzpedia-presentations-icon-light-transparent.png">
-          <img src="https://raw.githubusercontent.com/zamboni-lab/.github/main/profile/assets/mzpedia-presentations-icon-light-transparent.png" alt="mzpedia-presentations logo" width="64" height="64">
+          <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/zamboni-lab/.github/main/profile/assets/mzpedia-presentations-icon-dark-transparent.svg">
+          <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/zamboni-lab/.github/main/profile/assets/mzpedia-presentations-icon-light-transparent.svg">
+          <img src="https://raw.githubusercontent.com/zamboni-lab/.github/main/profile/assets/mzpedia-presentations-icon-light-transparent.svg" alt="mzpedia-presentations logo" width="64" height="64">
         </picture>
       </a>
     </td>
@@ -301,9 +301,9 @@ We develop computational tools, spectral resources, and reproducible workflows f
     <td align="center" width="96">
       <a href="https://github.com/zamboni-lab/fluxxy-dist">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/zamboni-lab/.github/main/profile/assets/fluxxy-icon-dark-transparent.png">
-          <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/zamboni-lab/.github/main/profile/assets/fluxxy-icon-light-transparent.png">
-          <img src="https://raw.githubusercontent.com/zamboni-lab/.github/main/profile/assets/fluxxy-icon-light-transparent.png" alt="FLUXXY logo" width="76" height="76">
+          <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/zamboni-lab/.github/main/profile/assets/fluxxy-icon-dark-transparent.svg">
+          <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/zamboni-lab/.github/main/profile/assets/fluxxy-icon-light-transparent.svg">
+          <img src="https://raw.githubusercontent.com/zamboni-lab/.github/main/profile/assets/fluxxy-icon-light-transparent.svg" alt="FLUXXY logo" width="76" height="76">
         </picture>
       </a>
     </td>
