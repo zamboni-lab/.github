@@ -118,6 +118,22 @@ We develop computational tools, spectral resources, and reproducible workflows f
     </td>
   </tr>
   <tr>
+    <td align="center" width="96">
+      <a href="https://github.com/zamboni-lab/mztab-m-rs">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/zamboni-lab/.github/main/profile/assets/mztab-m-rs-icon-dark-transparent.svg">
+          <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/zamboni-lab/.github/main/profile/assets/mztab-m-rs-icon-light-transparent.svg">
+          <img src="https://raw.githubusercontent.com/zamboni-lab/.github/main/profile/assets/mztab-m-rs-icon-light-transparent.svg" alt="mztab-m-rs logo" width="76" height="76">
+        </picture>
+      </a>
+    </td>
+    <td>
+      <a href="https://github.com/zamboni-lab/mztab-m-rs"><strong>mztab-m-rs</strong></a> · <code>Rust</code> <code>CLI</code> <code>Python</code> <code>R</code> <code>WASM</code><br>
+      Pure-Rust (<code>no_std</code>, zero-dependency) reader, writer, validator, formatter, and converter for HUPO-PSI <code>mzTab-M</code> (<code>2.0.0-M</code> &amp; <code>2.1.0-M</code>) metabolomics files, with CLI, WebAssembly browser demo, and Python/R bindings.<br>
+      <a href="https://zamboni-lab.github.io/mztab-m-rs/">Docs</a> · <a href="https://zamboni-lab.github.io/mztab-m-rs/demo/">Live Demo</a>
+    </td>
+  </tr>
+  <tr>
     <td align="center" width="96"></td>
     <td>
       <a href="https://github.com/zamboni-lab/masster-format"><strong>masster-format</strong></a> · <code>SQLite</code> <code>Parquet</code> <code>Python</code><br>
