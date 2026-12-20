@@ -120,6 +120,13 @@ We develop computational tools, spectral resources, and reproducible workflows f
   <tr>
     <td align="center" width="96"></td>
     <td>
+      <a href="https://github.com/zamboni-lab/masster-format"><strong>masster-format</strong></a> · <code>SQLite</code> <code>Parquet</code> <code>Python</code><br>
+      v4.0 SQLite + ZSTD Parquet format specification, SQL DDL, JSON schemas, and minimal Python readers (Polars, stdlib <code>sqlite3</code>, PyArrow/Pandas) for MASSter <code>.sample5</code> and <code>.study5</code> files (<a href="https://pypi.org/project/masster-light/"><code>masster-light</code> on PyPI</a>).
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="96"></td>
+    <td>
       <a href="https://github.com/zamboni-lab/SLAW"><strong>SLAW</strong></a> · <code>R</code> <code>Docker</code><br>
       Scalable, self-optimizing containerized processing workflow for untargeted DDA LC-MS data (predecessor to MASSter; <a href="https://doi.org/10.1021/acs.analchem.1c02687">Anal. Chem. 2021</a>).
     </td>
