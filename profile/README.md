@@ -216,35 +216,75 @@ We develop computational tools, spectral resources, and reproducible workflows f
     </td>
   </tr>
   <tr>
-    <td align="center" width="96"></td>
+    <td align="center" width="96">
+      <a href="https://github.com/zamboni-lab/mzpedia-io">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/zamboni-lab/.github/main/profile/assets/mzpedia-io-icon-dark-transparent.png">
+          <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/zamboni-lab/.github/main/profile/assets/mzpedia-io-icon-light-transparent.png">
+          <img src="https://raw.githubusercontent.com/zamboni-lab/.github/main/profile/assets/mzpedia-io-icon-light-transparent.png" alt="mzpedia-io logo" width="64" height="64">
+        </picture>
+      </a>
+    </td>
     <td>
       <a href="https://github.com/zamboni-lab/mzpedia-io"><strong>mzpedia-io</strong></a> · <code>Python</code> <code>CLI</code><br>
       Stage A converters transforming mzML, spectral libraries, TIMA/EBIMA, ENPKG, and ISA-Tab into validated PSI <code>mzTab-M 2.1.0-M</code> (<code>MzTabBundle</code>) and RO-Crate 1.2 archives.
     </td>
   </tr>
   <tr>
-    <td align="center" width="96"></td>
+    <td align="center" width="96">
+      <a href="https://github.com/zamboni-lab/mzpedia-core">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/zamboni-lab/.github/main/profile/assets/mzpedia-core-icon-dark-transparent.png">
+          <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/zamboni-lab/.github/main/profile/assets/mzpedia-core-icon-light-transparent.png">
+          <img src="https://raw.githubusercontent.com/zamboni-lab/.github/main/profile/assets/mzpedia-core-icon-light-transparent.png" alt="mzpedia-core logo" width="64" height="64">
+        </picture>
+      </a>
+    </td>
     <td>
       <a href="https://github.com/zamboni-lab/mzpedia-core"><strong>mzpedia-core</strong></a> · <code>Python</code><br>
       Stage B framework-free Python SDK: LinkML-compiled domain models, chemistry and spectral similarity kernels, calibrated Bayesian L1–L6 SEPIO structural elucidation, Wikidata/ChEBI/FastMASST linking, and RDF/SHACL/SSSOM/VoID export.
     </td>
   </tr>
   <tr>
-    <td align="center" width="96"></td>
+    <td align="center" width="96">
+      <a href="https://github.com/zamboni-lab/mzpedia-platform">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/zamboni-lab/.github/main/profile/assets/mzpedia-platform-icon-dark-transparent.png">
+          <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/zamboni-lab/.github/main/profile/assets/mzpedia-platform-icon-light-transparent.png">
+          <img src="https://raw.githubusercontent.com/zamboni-lab/.github/main/profile/assets/mzpedia-platform-icon-light-transparent.png" alt="mzpedia-platform logo" width="64" height="64">
+        </picture>
+      </a>
+    </td>
     <td>
       <a href="https://github.com/zamboni-lab/mzpedia-platform"><strong>mzpedia-platform</strong></a> · <code>Python</code> <code>FastAPI</code> <code>SPARQL</code><br>
       Stage B Linked Open Data runtime, NeoWiki 3-way curation ledger, QLever Graph Store CLI, W3C Cool URI / DX-PROF endpoints, and federated MS SPARQL <code>SERVICE</code> (<code>/service/ms</code>).
     </td>
   </tr>
   <tr>
-    <td align="center" width="96"></td>
+    <td align="center" width="96">
+      <a href="https://github.com/zamboni-lab/mzpedia-sparql-examples">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/zamboni-lab/.github/main/profile/assets/mzpedia-sparql-examples-icon-dark-transparent.png">
+          <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/zamboni-lab/.github/main/profile/assets/mzpedia-sparql-examples-icon-light-transparent.png">
+          <img src="https://raw.githubusercontent.com/zamboni-lab/.github/main/profile/assets/mzpedia-sparql-examples-icon-light-transparent.png" alt="mzpedia-sparql-examples logo" width="64" height="64">
+        </picture>
+      </a>
+    </td>
     <td>
       <a href="https://github.com/zamboni-lab/mzpedia-sparql-examples"><strong>mzpedia-sparql-examples</strong></a> · <code>SPARQL</code> <code>SHACL</code><br>
       Catalog of 73 SIB-compliant <code>sh:SPARQLExecutable</code> SPARQL 1.1 competency queries for the mzpedia knowledge graph (<a href="https://zamboni-lab.github.io/mzpedia-sparql-examples/">Docs</a>).
     </td>
   </tr>
   <tr>
-    <td align="center" width="96"></td>
+    <td align="center" width="96">
+      <a href="https://github.com/zamboni-lab/mzpedia-presentations">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/zamboni-lab/.github/main/profile/assets/mzpedia-presentations-icon-dark-transparent.png">
+          <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/zamboni-lab/.github/main/profile/assets/mzpedia-presentations-icon-light-transparent.png">
+          <img src="https://raw.githubusercontent.com/zamboni-lab/.github/main/profile/assets/mzpedia-presentations-icon-light-transparent.png" alt="mzpedia-presentations logo" width="64" height="64">
+        </picture>
+      </a>
+    </td>
     <td>
       <a href="https://github.com/zamboni-lab/mzpedia-presentations"><strong>mzpedia-presentations</strong></a> · <code>Quarto</code> <code>Reveal.js</code><br>
       Talks, Quarto Reveal.js slide decks, and shared visual assets for mzpedia.
