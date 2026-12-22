@@ -208,7 +208,15 @@ We develop computational tools, spectral resources, and reproducible workflows f
     </td>
   </tr>
   <tr>
-    <td align="center" width="96"></td>
+    <td align="center" width="96">
+      <a href="https://github.com/zamboni-lab/smartclass">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/zamboni-lab/.github/main/profile/assets/smartclass-icon-dark-transparent.svg">
+          <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/zamboni-lab/.github/main/profile/assets/smartclass-icon-light-transparent.svg">
+          <img src="https://raw.githubusercontent.com/zamboni-lab/.github/main/profile/assets/smartclass-icon-light-transparent.svg" alt="smartclass logo" width="76" height="76">
+        </picture>
+      </a>
+    </td>
     <td>
       <a href="https://github.com/zamboni-lab/smartclass"><strong>smartclass</strong></a> · <code>Python</code><br>
       Toolkit and Wikidata-linked resource for classifying chemical structures and chemical class hierarchies with SMARTS patterns (<a href="https://zamboni-lab.github.io/smartclass/">Docs</a>).
