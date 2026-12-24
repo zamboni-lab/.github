@@ -340,7 +340,8 @@ We develop computational tools, spectral resources, and reproducible workflows f
     </td>
     <td>
       <a href="https://github.com/zamboni-lab/fluxxy-dist"><strong>fluxxy-dist</strong></a> · <code>Rust</code> <code>Python</code> <code>CLI</code><br>
-      Pure-Rust engine for steady-state and isotopically non-stationary <sup>13</sup>C-Metabolic Flux Analysis (<code>INST-MFA</code>) and GPU-accelerated Simulation-Based Inference (<code>SBI</code>), shipped as a standalone CLI and Python wheel.
+      Pure-Rust engine for steady-state and isotopically non-stationary <sup>13</sup>C-Metabolic Flux Analysis (<code>INST-MFA</code>) and GPU-accelerated Simulation-Based Inference (<code>SBI</code>), shipped as a standalone CLI and Python wheel.<br>
+      <a href="https://zamboni-lab.github.io/fluxxy-dist/">Portfolio &amp; Docs</a> · <a href="https://zamboni-lab.github.io/fluxxy-dist/benchmarks.html">Benchmarks</a> · <a href="https://zamboni-lab.github.io/fluxxy-dist/downloads.html">Open Archive</a>
     </td>
   </tr>
   <tr>
